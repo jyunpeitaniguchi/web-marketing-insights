@@ -1,2 +1,15 @@
-# web-marketing-insights
-A collection of notes and resources related to SEO, affiliate marketing, and digital strategies.  Maintained by Junpei Taniguchi from MediaGeek Inc. More insights: https://media-geek.co.jp/
+# Web Marketing Insights
+
+このリポジトリでは、SEOやアフィリエイト、Webマーケティングに関する知見やメモをまとめています。
+
+日々の運用や検証の中で得た内容を中心に、シンプルな形で整理しています。
+
+- SEOの基礎および実践的な考え方
+- アフィリエイト運用に関する知見
+- コンテンツ制作・改善に関するメモ
+- Webマーケティング関連の簡易データ
+
+運営：MediaGeek株式会社 谷口順平
+
+Webマーケティングに関する情報は以下でも発信しています：
+https://media-geek.co.jp/
